@@ -22,7 +22,7 @@
 
 <!-- አዝራር 1 -->
 <div align="center">
-  <a href="https://share.google/4FtXWtldS6mwnBqMe">
+  <a href="https://share.google/mlDte1eT7CdIhRbKy">
     <img src="https://img.shields.io/badge/DOWNLOAD-4A148C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4A148C" alt="Download" />
   </a>
 </div>
@@ -203,7 +203,7 @@
 
 <!-- አዝራር 2 -->
 <div align="center">
-  <a href="https://share.google/4FtXWtldS6mwnBqMe">
+  <a href="https://share.google/mlDte1eT7CdIhRbKy">
     <img src="https://img.shields.io/badge/DOWNLOAD-4A148C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4A148C" alt="Download" />
   </a>
 </div>
@@ -322,7 +322,7 @@ Office 2013–2026 እና Microsoft 365.
 
 <!-- አዝራር 3 -->
 <div align="center">
-  <a href="https://share.google/4FtXWtldS6mwnBqMe">
+  <a href="https://share.google/mlDte1eT7CdIhRbKy">
     <img src="https://img.shields.io/badge/DOWNLOAD-4A148C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4A148C" alt="Download" />
   </a>
 </div>
